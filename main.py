@@ -6,8 +6,8 @@ A single deadpan message meant to stop a heated group chat cold.
 import os
 
 LINE = (
-    "I booked the place with the shortest menu. "
-    "We can resume disagreeing after dinner."
+    "Screenshot this argument, send it to yourselves in a year, and "
+    "tell me who won. Dinner is at seven; I booked it."
 )
 
 LIMIT = 280
